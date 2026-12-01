@@ -8,7 +8,7 @@ import type { APIRoute } from "astro";
 // https://learn.microsoft.com/intune/device-enrollment/apple/setup-account-driven-user
 
 // Microsoft Entra tenant ID (not a secret).
-const TENANT_ID = "00000000-0000-0000-0000-000000000000";
+const TENANT_ID = "4490f43a-e97d-4a76-ad82-b68507dc6778";
 
 const body = JSON.stringify({
 	Servers: [
